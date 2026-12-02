@@ -18,10 +18,10 @@
                 "language": "Python",
                 "license": "BSD-3-Clause",
                 "last_commit": "2026-11-23T13:40:27Z",
-                "open_issues": 104,
+                "open_issues": 107,
                 "owner": "PokeAPI",
                 "repo": "pokeapi",
-                "stars": 5496,
+                "stars": 5498,
                 "topics": [
                   "api",
                   "beginner-friendly",
@@ -99,10 +99,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-24T15:01:11Z",
-                "open_issues": 169,
+                "open_issues": 170,
                 "owner": "tcgdex",
                 "repo": "cards-database",
-                "stars": 1218,
+                "stars": 1220,
                 "topics": [
                   "bunjs",
                   "card",
@@ -341,7 +341,7 @@
                 "open_issues": 26,
                 "owner": "skydoves",
                 "repo": "Pokedex",
-                "stars": 8392,
+                "stars": 8393,
                 "topics": [
                   "android",
                   "coroutines",
@@ -370,11 +370,11 @@
                 "id": 3038446,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T23:27:25Z",
-                "open_issues": 311,
+                "last_commit": "2026-12-02T10:18:39Z",
+                "open_issues": 314,
                 "owner": "smogon",
                 "repo": "pokemon-showdown",
-                "stars": 6061,
+                "stars": 6062,
                 "topics": [
                   "hacktoberfest"
                 ]
@@ -523,7 +523,7 @@
                 "open_issues": 173,
                 "owner": "PokemonGoF",
                 "repo": "PokemonGo-Bot",
-                "stars": 3926,
+                "stars": 3925,
                 "topics": [
                   "automation",
                   "bot",
@@ -763,7 +763,7 @@
                 "language": "Jupyter Notebook",
                 "license": "MIT",
                 "last_commit": "2026-09-11T22:05:43Z",
-                "open_issues": 84,
+                "open_issues": 85,
                 "owner": "PWhiddy",
                 "repo": "PokemonRedExperiments",
                 "stars": 7945,
@@ -787,7 +787,7 @@
                 "open_issues": 22,
                 "owner": "pret",
                 "repo": "pokered",
-                "stars": 5053,
+                "stars": 5052,
                 "topics": [
                   "disassembly",
                   "gameboy",
@@ -814,7 +814,7 @@
                 "open_issues": 47,
                 "owner": "LazoVelko",
                 "repo": "Pokemon-Terminal",
-                "stars": 4815,
+                "stars": 4816,
                 "topics": [
                   "bash",
                   "iterm2",
@@ -895,7 +895,7 @@
                 "open_issues": 22,
                 "owner": "msikma",
                 "repo": "pokesprite",
-                "stars": 1305,
+                "stars": 1306,
                 "topics": [
                   "icons",
                   "pokedex",
@@ -1391,7 +1391,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T04:47:13.629Z",
+    "last_updated": "2026-12-02T12:32:21.088Z",
     "original_repository_info": {
       "archived": false,
       "description": ":video_game: A curated list of awesome Pokémon & Pokémon Go resources, tools and more.",
@@ -1400,7 +1400,7 @@
       "language": null,
       "license": null,
       "last_commit": "2024-11-11T03:17:16Z",
-      "open_issues": 23,
+      "open_issues": 24,
       "owner": "tobiasbueschel",
       "repo": "awesome-pokemon",
       "stars": 715,
